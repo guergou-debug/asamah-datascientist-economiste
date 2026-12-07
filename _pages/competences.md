@@ -173,10 +173,45 @@ author_profile: true
 
 </details>
 
-## 🏆 Distinctions
+## 🏆 Distinctions & Honneurs
 
-<div style="background: #f0f8ff; padding: 20px; border-radius: 10px; border-left: 4px solid #FFD700;">
-  <p style="font-size: 1.05em; color: #222; margin: 0;">
-    🏅 <strong>Prix d'Excellence du Niger</strong> — Baccalauréat 2022 (Top 5 National)
-  </p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; margin: 30px 0;">
+
+  <!-- Bloc Classement BAC -->
+  <div style="background: #f0f8ff; padding: 25px; border-radius: 12px; border-left: 4px solid #FFD700; box-shadow: 0 2px 8px rgba(0,0,0,0.04); display: flex; flex-direction: column; justify-content: space-between;">
+    <div>
+      <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px;">
+        <span style="background: #FFD700; color: #333; padding: 2px 12px; border-radius: 12px; font-size: 0.7em; font-weight: bold;">Excellence</span>
+        <span style="color: #888; font-size: 0.85em;">2022</span>
+      </div>
+      <h4 style="margin: 0 0 10px 0; color: #B8860B; font-size: 1.2em;">🏅 Classement au Baccalauréat</h4>
+      <p style="font-size: 0.9em; color: #333; line-height: 1.5; margin-bottom: 20px;">
+        Classement officiel au Baccalauréat 2022. 
+        <br><strong style="color: #B8860B;">Mention Très Bien — Top 5 National</strong>.
+      </p>
+    </div>
+    <div>
+      <a href="https://guergou-debug.github.io/asamah-datascientist-economiste/assets/images/documents/certificats/Classement_BAC.pdf" target="_blank" style="background: #FFD700; color: #333; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em; font-weight: bold;">📄 Voir le classement</a>
+    </div>
+  </div>
+
+  <!-- Bloc Attestation Prix -->
+  <div style="background: #f0faf4; padding: 25px; border-radius: 12px; border-left: 4px solid #20C997; box-shadow: 0 2px 8px rgba(0,0,0,0.04); display: flex; flex-direction: column; justify-content: space-between;">
+    <div>
+      <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px;">
+        <span style="background: #20C997; color: white; padding: 2px 12px; border-radius: 12px; font-size: 0.7em; font-weight: bold;">Mérite</span>
+        <span style="color: #888; font-size: 0.85em;">2022</span>
+      </div>
+      <h4 style="margin: 0 0 10px 0; color: #138D75; font-size: 1.2em;">🏆 Attestation de Prix d'Excellence</h4>
+      <p style="font-size: 0.9em; color: #333; line-height: 1.5; margin-bottom: 20px;">
+        Attestation officielle de distinction honorifique. 
+        <br><strong style="color: #138D75;">Prix d'Excellence du Niger</strong> décerné pour l'excellence académique.
+      </p>
+    </div>
+    <div>
+      <a href="https://guergou-debug.github.io/asamah-datascientist-economiste/assets/images/documents/certificats/Attestation_prix_excellence.pdf" target="_blank" style="background: #20C997; color: white; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em; font-weight: bold;">📄 Voir l'attestation</a>
+    </div>
+  </div>
+
+</div>
 </div>
