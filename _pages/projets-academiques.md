@@ -8,6 +8,27 @@ author_profile: true
 Voici une sélection de mes projets en économétrie, data science, analyse spatiale et traitement du langage.
 
 
+## 🗺️ Débordements spatiaux entre fiscalité et croissance dans l'UE-27
+
+<div style="background: #ffffff; padding: 25px; border-radius: 12px; margin: 15px 0; border: 1px solid #e8ecf1; box-shadow: 0 2px 8px rgba(0,0,0,0.06);">
+
+  <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px;">
+    <span style="background: #17A2B8; color: white; padding: 2px 12px; border-radius: 12px; font-size: 0.7em; font-weight: bold;">Projet</span>
+    <span style="color: #888; font-size: 0.85em;">2026 – 2027</span>
+  </div>
+
+  <h3 style="color: #17A2B8; margin: 0 0 5px 0;">Économétrie spatiale en panel : réplication et extension</h3>
+
+  <p style="color: #444; font-size: 0.95em; line-height: 1.5; margin: 5px 0 15px 0;">
+    Réplication de Kopczewska et al. (2017) sur l'UE-27 (2014–2024) : effets de débordement entre fiscalité et croissance, comparaison des voisinages géographique et commercial, et robustesse par luminosité nocturne VIIRS.
+  </p>
+
+  <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+    <a href="https://github.com/guergou-debug/Projets-Academiques-/tree/main/Econometrie%20Spatiale/Rapport%20TP%20Groupe%201.pdf" style="background: #17A2B8; color: white; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">📥 Télécharger le rapport</a>
+    <a href="https://github.com/guergou-debug/Projets-Academiques-/tree/main/Econometrie%20Spatiale" target="_blank" style="background: #f0f8fa; color: #333; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">🐙 Voir le projet sur GitHub</a>
+  </div>
+</div>
+
 ## 🏨 MOROCCO-STAY | Analyse du marché touristique marocain
 
 <div style="background: #ffffff; padding: 25px; border-radius: 12px; margin: 15px 0; border: 1px solid #e8ecf1; box-shadow: 0 2px 8px rgba(0,0,0,0.06);">
