@@ -18,22 +18,11 @@ Voici une sélection de mes projets en économétrie, data science, analyse spat
     <span style="background: #eef2ff; color: #4338CA; padding: 2px 12px; border-radius: 12px; font-size: 0.7em; font-weight: bold;">Verdict : ~88 % interne</span>
   </div>
 
-  <h3 style="color: #4338CA; margin: 0 0 8px 0;">Décomposition Shapley–Owen sur 10 479 entreprises indiennes (WBES 2025)</h3>
+  <h3 style="color: #4338CA; margin: 0 0 5px 0;">Décomposition Shapley–Owen sur 10 479 entreprises indiennes (WBES 2025)</h3>
 
-  <p style="color: #444; font-size: 0.95em; line-height: 1.6; margin: 5px 0 15px 0;">
-    Sur 10 479 entreprises formelles indiennes (WBES 2025, représentative de 44,87 M d'établissements), les <strong>facteurs internes</strong> captent <strong>~88 %</strong> du pouvoir explicatif hors effets de structure, contre <strong>~12 %</strong> pour les contraintes externes. Estimations pondérées <code>svy</code>, décomposition exacte de Shapley–Owen du R², bloc externe testé en perceptions <em>et</em> en version 100 % objective, régressions quantiles et 2SLS.
+  <p style="color: #444; font-size: 0.95em; line-height: 1.5; margin: 5px 0 15px 0;">
+    Sur 10 479 entreprises formelles indiennes, les facteurs internes expliquent près de 88 % des écarts de productivité, contre 12 % pour les contraintes externes. Une décomposition exacte de Shapley–Owen tranche le duel entre climat des affaires et capacités propres des firmes.
   </p>
-
-  <p style="color: #555; font-size: 0.88em; line-height: 1.5; margin: 0 0 15px 0;">
-    <strong>Résultats :</strong> R² total 0,468 (88,75 % interne vs 11,25 % externe) ; bloc objectif 87,39 % vs 12,61 % ; manufacturier 88,80 % vs 11,20 %. Moteurs internes : coût salarial, taille, capital étranger, site web. Frictions externes : coupures électriques et rationnement du crédit (surtout q10–q25 pour la charge réglementaire).
-  </p>
-
-  <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px;">
-    <span style="background: #eef2ff; color: #4338CA; padding: 5px 10px; border-radius: 15px; font-size: 0.78em;">Stata / svy</span>
-    <span style="background: #eef2ff; color: #4338CA; padding: 5px 10px; border-radius: 15px; font-size: 0.78em;">Shapley–Owen</span>
-    <span style="background: #eef2ff; color: #4338CA; padding: 5px 10px; border-radius: 15px; font-size: 0.78em;">Quantiles</span>
-    <span style="background: #eef2ff; color: #4338CA; padding: 5px 10px; border-radius: 15px; font-size: 0.78em;">WBES 2025</span>
-  </div>
 
   <div style="display: flex; flex-wrap: wrap; gap: 10px;">
     <a href="https://github.com/guergou-debug/Projets-Academiques-/tree/main/Productivite%20Inde/rapport_inde_2025.pdf" style="background: #4338CA; color: white; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">📥 Télécharger le rapport</a>
@@ -244,14 +233,8 @@ Voici une sélection de mes projets en économétrie, data science, analyse spat
   <h3 style="color: #B45309; margin: 0 0 5px 0;">Faits stylisés et détendance sur 13 séries macroéconomiques</h3>
 
   <p style="color: #444; font-size: 0.95em; line-height: 1.5; margin: 5px 0 15px 0;">
-    Analyse des fluctuations macroéconomiques du Niger (1990–2024, 35 obs., 13 séries WDI) via filtre <code>BP_3(2,8)</code> comparé à HP(λ=10), HP(λ=100) et différentiation première. Volatilité relative au PIB réel (σ=1,80), procyclicité et dynamique temporelle : <code>fbcf</code> procyclique (+0,46, σ rel. 3,83), <code>conso_men</code> +0,38 (σ rel. 0,81), <code>m2_pib</code> contracyclique à t=0 (−0,35) puis +0,55 à t+2, <code>tx_change</code> le plus volatil (4,73). Procyclicité contemporaine robuste aux 4 filtres.
+    Sur 35 années (1990–2024) et 13 séries de la Banque mondiale, le filtre passe-bande BP_3(2,8) isole les cycles de 2 à 8 ans et compare quatre méthodes de détendance. L'investissement ressort comme la composante la plus procyclique et la plus volatile, tandis que les agrégats monétaires et les prix affichent des corrélations retardées.
   </p>
-
-  <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px;">
-    <span style="background: #fffbeb; color: #B45309; padding: 5px 10px; border-radius: 15px; font-size: 0.78em;">Filtre BP_3(2,8)</span>
-    <span style="background: #fffbeb; color: #B45309; padding: 5px 10px; border-radius: 15px; font-size: 0.78em;">HP λ=10 / 100</span>
-    <span style="background: #fffbeb; color: #B45309; padding: 5px 10px; border-radius: 15px; font-size: 0.78em;">Faits stylisés</span>
-  </div>
 
   <div style="display: flex; flex-wrap: wrap; gap: 10px;">
     <a href="https://github.com/guergou-debug/Projets-Academiques-/tree/main/Cycle%20Economique%20Niger/rapport_cycle_niger.pdf" style="background: #B45309; color: white; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">📥 Télécharger le rapport</a>
@@ -272,15 +255,8 @@ Voici une sélection de mes projets en économétrie, data science, analyse spat
   <h3 style="color: #0E7490; margin: 0 0 5px 0;">Faits stylisés, calibration Dynare et simulations IRF</h3>
 
   <p style="color: #444; font-size: 0.95em; line-height: 1.5; margin: 5px 0 15px 0;">
-    Chaîne complète RBC sur la France (1980Q1–2026Q3, N=187 ; pré-COVID N=160) : extraction Eurostat via API, faits stylisés (HP λ=1600), calibration et résolution <code>rbc_france.mod</code> sous Dynare 7.2, IRF sur 40 trimestres. Succès : volatilité du PIB captée à 96,6 %, hiérarchie σ(I) > σ(Y) > σ(C) respectée, FBCF à 2,64 % vs 2,449 %, consommation P3 à 84,7 %, productivité horaire à 87,8 %. Limites : heures sous-volatiles (40,1 %) et acyclisme salarial.
+    Sur 187 trimestres (1980Q1–2026Q3), un modèle RBC calibré sous Dynare reproduit 96,6 % de la volatilité du PIB et la hiérarchie σ(I) > σ(Y) > σ(C). Le diagnostic révèle toutefois des limites structurelles : heures sous-volatiles et acyclisme salarial.
   </p>
-
-  <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px;">
-    <span style="background: #ecfeff; color: #0E7490; padding: 5px 10px; border-radius: 15px; font-size: 0.78em;">Dynare / Octave</span>
-    <span style="background: #ecfeff; color: #0E7490; padding: 5px 10px; border-radius: 15px; font-size: 0.78em;">RBC</span>
-    <span style="background: #ecfeff; color: #0E7490; padding: 5px 10px; border-radius: 15px; font-size: 0.78em;">IRF</span>
-    <span style="background: #ecfeff; color: #0E7490; padding: 5px 10px; border-radius: 15px; font-size: 0.78em;">Eurostat API</span>
-  </div>
 
   <div style="display: flex; flex-wrap: wrap; gap: 10px;">
     <a href="https://github.com/guergou-debug/Projets-Academiques-/tree/main/RBC%20France/rapport_rbc_france.pdf" style="background: #0E7490; color: white; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">📥 Télécharger le rapport</a>
