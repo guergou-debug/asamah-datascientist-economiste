@@ -7,6 +7,41 @@ author_profile: true
 
 Voici une sélection de mes projets en économétrie, data science, analyse spatiale et traitement du langage.
 
+
+## 🏭 Productivité des entreprises en Inde : capacités internes ou climat des affaires ?
+
+<div style="background: #ffffff; padding: 25px; border-radius: 12px; margin: 15px 0; border: 1px solid #e8ecf1; box-shadow: 0 2px 8px rgba(0,0,0,0.06);">
+
+  <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px;">
+    <span style="background: #4338CA; color: white; padding: 2px 12px; border-radius: 12px; font-size: 0.7em; font-weight: bold;">Projet</span>
+    <span style="color: #888; font-size: 0.85em;">2026 – 2027</span>
+    <span style="background: #eef2ff; color: #4338CA; padding: 2px 12px; border-radius: 12px; font-size: 0.7em; font-weight: bold;">Verdict : ~88 % interne</span>
+  </div>
+
+  <h3 style="color: #4338CA; margin: 0 0 8px 0;">Décomposition Shapley–Owen sur 10 479 entreprises indiennes (WBES 2025)</h3>
+
+  <p style="color: #444; font-size: 0.95em; line-height: 1.6; margin: 5px 0 15px 0;">
+    Sur 10 479 entreprises formelles indiennes (WBES 2025, représentative de 44,87 M d'établissements), les <strong>facteurs internes</strong> captent <strong>~88 %</strong> du pouvoir explicatif hors effets de structure, contre <strong>~12 %</strong> pour les contraintes externes. Estimations pondérées <code>svy</code>, décomposition exacte de Shapley–Owen du R², bloc externe testé en perceptions <em>et</em> en version 100 % objective, régressions quantiles et 2SLS.
+  </p>
+
+  <p style="color: #555; font-size: 0.88em; line-height: 1.5; margin: 0 0 15px 0;">
+    <strong>Résultats :</strong> R² total 0,468 (88,75 % interne vs 11,25 % externe) ; bloc objectif 87,39 % vs 12,61 % ; manufacturier 88,80 % vs 11,20 %. Moteurs internes : coût salarial, taille, capital étranger, site web. Frictions externes : coupures électriques et rationnement du crédit (surtout q10–q25 pour la charge réglementaire).
+  </p>
+
+  <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px;">
+    <span style="background: #eef2ff; color: #4338CA; padding: 5px 10px; border-radius: 15px; font-size: 0.78em;">Stata / svy</span>
+    <span style="background: #eef2ff; color: #4338CA; padding: 5px 10px; border-radius: 15px; font-size: 0.78em;">Shapley–Owen</span>
+    <span style="background: #eef2ff; color: #4338CA; padding: 5px 10px; border-radius: 15px; font-size: 0.78em;">Quantiles</span>
+    <span style="background: #eef2ff; color: #4338CA; padding: 5px 10px; border-radius: 15px; font-size: 0.78em;">WBES 2025</span>
+  </div>
+
+  <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+    <a href="https://github.com/guergou-debug/Projets-Academiques-/tree/main/Productivite%20Inde/rapport_inde_2025.pdf" style="background: #4338CA; color: white; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">📥 Télécharger le rapport</a>
+    <a href="https://github.com/guergou-debug/Projets-Academiques-/tree/main/Productivite%20Inde" target="_blank" style="background: #eef2ff; color: #333; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">🐙 Voir le projet sur GitHub</a>
+  </div>
+</div>
+
+
 ## 🗺️ Débordements spatiaux entre fiscalité et croissance dans l'UE-27
 
 <div style="background: #ffffff; padding: 25px; border-radius: 12px; margin: 15px 0; border: 1px solid #e8ecf1; box-shadow: 0 2px 8px rgba(0,0,0,0.06);">
@@ -108,6 +143,7 @@ Voici une sélection de mes projets en économétrie, data science, analyse spat
   </div>
 </div>
 
+
 ## 🛰️ Activité économique au Niger par les données nocturnes (NTL)
 
 <div style="background: #ffffff; padding: 25px; border-radius: 12px; margin: 15px 0; border: 1px solid #e8ecf1; box-shadow: 0 2px 8px rgba(0,0,0,0.06);">
@@ -128,6 +164,7 @@ Voici une sélection de mes projets en économétrie, data science, analyse spat
     <a href="https://github.com/guergou-debug/Projets-Academiques-/tree/main/NTL%20et%20PIB%20Niger/article-un-niger-ntl-pib" target="_blank" style="background: #fdf4f0; color: #333; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">🐙 Voir le projet sur GitHub</a>
   </div>
 </div>
+
 
 ## 💼 Le Marché de l'Emploi Formel au Niger
 
@@ -150,6 +187,7 @@ Voici une sélection de mes projets en économétrie, data science, analyse spat
   </div>
 </div>
 
+
 ## 📱 Analyse des sentiments médiatiques au Niger (Text Mining)
 
 <div style="background: #ffffff; padding: 25px; border-radius: 12px; margin: 15px 0; border: 1px solid #e8ecf1; box-shadow: 0 2px 8px rgba(0,0,0,0.06);">
@@ -170,6 +208,7 @@ Voici une sélection de mes projets en économétrie, data science, analyse spat
     <a href="https://github.com/guergou-debug/Projets-Academiques-/tree/main/enqueteur_niger_mining" target="_blank" style="background: #fdf0f0; color: #333; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">🐙 Voir le projet sur GitHub</a>
   </div>
 </div>
+
 
 ## 🚢 Analyse de survie sur le Titanic
 
@@ -192,7 +231,65 @@ Voici une sélection de mes projets en économétrie, data science, analyse spat
   </div>
 </div>
 
-## 🏫 Application de gestion scolaire
+
+## 📈 Analyse du cycle économique du Niger (1990–2024)
+
+<div style="background: #ffffff; padding: 25px; border-radius: 12px; margin: 15px 0; border: 1px solid #e8ecf1; box-shadow: 0 2px 8px rgba(0,0,0,0.06);">
+
+  <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px;">
+    <span style="background: #B45309; color: white; padding: 2px 12px; border-radius: 12px; font-size: 0.7em; font-weight: bold;">Projet</span>
+    <span style="color: #888; font-size: 0.85em;">2026</span>
+  </div>
+
+  <h3 style="color: #B45309; margin: 0 0 5px 0;">Faits stylisés et détendance sur 13 séries macroéconomiques</h3>
+
+  <p style="color: #444; font-size: 0.95em; line-height: 1.5; margin: 5px 0 15px 0;">
+    Analyse des fluctuations macroéconomiques du Niger (1990–2024, 35 obs., 13 séries WDI) via filtre <code>BP_3(2,8)</code> comparé à HP(λ=10), HP(λ=100) et différentiation première. Volatilité relative au PIB réel (σ=1,80), procyclicité et dynamique temporelle : <code>fbcf</code> procyclique (+0,46, σ rel. 3,83), <code>conso_men</code> +0,38 (σ rel. 0,81), <code>m2_pib</code> contracyclique à t=0 (−0,35) puis +0,55 à t+2, <code>tx_change</code> le plus volatil (4,73). Procyclicité contemporaine robuste aux 4 filtres.
+  </p>
+
+  <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px;">
+    <span style="background: #fffbeb; color: #B45309; padding: 5px 10px; border-radius: 15px; font-size: 0.78em;">Filtre BP_3(2,8)</span>
+    <span style="background: #fffbeb; color: #B45309; padding: 5px 10px; border-radius: 15px; font-size: 0.78em;">HP λ=10 / 100</span>
+    <span style="background: #fffbeb; color: #B45309; padding: 5px 10px; border-radius: 15px; font-size: 0.78em;">Faits stylisés</span>
+  </div>
+
+  <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+    <a href="https://github.com/guergou-debug/Projets-Academiques-/tree/main/Cycle%20Economique%20Niger/rapport_cycle_niger.pdf" style="background: #B45309; color: white; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">📥 Télécharger le rapport</a>
+    <a href="https://github.com/guergou-debug/Projets-Academiques-/tree/main/Cycle%20Economique%20Niger" target="_blank" style="background: #fffbeb; color: #333; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">🐙 Voir le projet sur GitHub</a>
+  </div>
+</div>
+
+
+## 🇫🇷 Modèle RBC appliqué à la France (1980–2026)
+
+<div style="background: #ffffff; padding: 25px; border-radius: 12px; margin: 15px 0; border: 1px solid #e8ecf1; box-shadow: 0 2px 8px rgba(0,0,0,0.06);">
+
+  <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px;">
+    <span style="background: #0E7490; color: white; padding: 2px 12px; border-radius: 12px; font-size: 0.7em; font-weight: bold;">Projet</span>
+    <span style="color: #888; font-size: 0.85em;">2026 – 2027</span>
+  </div>
+
+  <h3 style="color: #0E7490; margin: 0 0 5px 0;">Faits stylisés, calibration Dynare et simulations IRF</h3>
+
+  <p style="color: #444; font-size: 0.95em; line-height: 1.5; margin: 5px 0 15px 0;">
+    Chaîne complète RBC sur la France (1980Q1–2026Q3, N=187 ; pré-COVID N=160) : extraction Eurostat via API, faits stylisés (HP λ=1600), calibration et résolution <code>rbc_france.mod</code> sous Dynare 7.2, IRF sur 40 trimestres. Succès : volatilité du PIB captée à 96,6 %, hiérarchie σ(I) > σ(Y) > σ(C) respectée, FBCF à 2,64 % vs 2,449 %, consommation P3 à 84,7 %, productivité horaire à 87,8 %. Limites : heures sous-volatiles (40,1 %) et acyclisme salarial.
+  </p>
+
+  <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px;">
+    <span style="background: #ecfeff; color: #0E7490; padding: 5px 10px; border-radius: 15px; font-size: 0.78em;">Dynare / Octave</span>
+    <span style="background: #ecfeff; color: #0E7490; padding: 5px 10px; border-radius: 15px; font-size: 0.78em;">RBC</span>
+    <span style="background: #ecfeff; color: #0E7490; padding: 5px 10px; border-radius: 15px; font-size: 0.78em;">IRF</span>
+    <span style="background: #ecfeff; color: #0E7490; padding: 5px 10px; border-radius: 15px; font-size: 0.78em;">Eurostat API</span>
+  </div>
+
+  <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+    <a href="https://github.com/guergou-debug/Projets-Academiques-/tree/main/RBC%20France/rapport_rbc_france.pdf" style="background: #0E7490; color: white; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">📥 Télécharger le rapport</a>
+    <a href="https://github.com/guergou-debug/Projets-Academiques-/tree/main/RBC%20France" target="_blank" style="background: #ecfeff; color: #333; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">🐙 Voir le projet sur GitHub</a>
+  </div>
+</div>
+
+
+## 🏫 Application de gestion scolaire (Excel VBA)
 
 <div style="background: #ffffff; padding: 25px; border-radius: 12px; margin: 15px 0; border: 1px solid #e8f0e8; box-shadow: 0 2px 8px rgba(0,0,0,0.06);">
 
