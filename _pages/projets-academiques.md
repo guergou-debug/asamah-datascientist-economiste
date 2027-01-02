@@ -25,8 +25,8 @@ Voici une sélection de mes projets en économétrie, data science, analyse spat
   </p>
 
   <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-    <a href="https://github.com/guergou-debug/Projets-Academiques-/tree/main/Productivite%20Inde/rapport_inde_2025.pdf" style="background: #4338CA; color: white; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">📥 Télécharger le rapport</a>
-    <a href="https://github.com/guergou-debug/Projets-Academiques-/tree/main/Productivite%20Inde" target="_blank" style="background: #eef2ff; color: #333; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">🐙 Voir le projet sur GitHub</a>
+    <a href="https://github.com/guergou-debug/Projets-Academiques-/blob/main/Productivit%C3%A9%20en%20Inde/rapport_inde_2025.pdf" style="background: #4338CA; color: white; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">📥 Télécharger le rapport</a>
+    <a href="https://github.com/guergou-debug/Projets-Academiques-/tree/main/Productivit%C3%A9%20en%20Inde" target="_blank" style="background: #eef2ff; color: #333; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">🐙 Voir le projet sur GitHub</a>
   </div>
 </div>
 
@@ -47,7 +47,7 @@ Voici une sélection de mes projets en économétrie, data science, analyse spat
   </p>
 
   <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-    <a href="https://github.com/guergou-debug/Projets-Academiques-/tree/main/Econometrie%20Spatiale/Rapport%20TP%20Groupe%201.pdf" style="background: #17A2B8; color: white; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">📥 Télécharger le rapport</a>
+    <a href="https://github.com/guergou-debug/Projets-Academiques-/blob/main/Econometrie%20Spatiale/Rapport%20TP%20Groupe%201.pdf" style="background: #17A2B8; color: white; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">📥 Télécharger le rapport</a>
     <a href="https://github.com/guergou-debug/Projets-Academiques-/tree/main/Econometrie%20Spatiale" target="_blank" style="background: #f0f8fa; color: #333; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">🐙 Voir le projet sur GitHub</a>
   </div>
 </div>
@@ -127,7 +127,7 @@ Voici une sélection de mes projets en économétrie, data science, analyse spat
   </p>
 
   <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-    <a href="https://github.com/guergou-debug/Projets-Academiques-/tree/main/MEGC_ZLECAf/Rapport du Projet.pdf" style="background: #6F42C1; color: white; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">📥 Télécharger le rapport</a>
+    <a href="https://github.com/guergou-debug/Projets-Academiques-/blob/main/MEGC_ZLECAf/Rapport%20du%20Projet.pdf" style="background: #6F42C1; color: white; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">📥 Télécharger le rapport</a>
     <a href="https://github.com/guergou-debug/Projets-Academiques-/tree/main/MEGC_ZLECAf" target="_blank" style="background: #f4f0f8; color: #333; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">🐙 Voir le projet sur GitHub</a>
   </div>
 </div>
@@ -149,7 +149,7 @@ Voici une sélection de mes projets en économétrie, data science, analyse spat
   </p>
 
   <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-    <a href="https://github.com/guergou-debug/Projets-Academiques-/tree/main/NTL%20et%20PIB%20Niger/article-un-niger-ntl-pib/main.pdf" style="background: #FD7E14; color: white; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">📥 Télécharger le rapport</a>
+    <a href="https://github.com/guergou-debug/Projets-Academiques-/blob/main/NTL%20et%20PIB%20Niger/article-un-niger-ntl-pib/main.pdf" style="background: #FD7E14; color: white; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">📥 Télécharger le rapport</a>
     <a href="https://github.com/guergou-debug/Projets-Academiques-/tree/main/NTL%20et%20PIB%20Niger/article-un-niger-ntl-pib" target="_blank" style="background: #fdf4f0; color: #333; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">🐙 Voir le projet sur GitHub</a>
   </div>
 </div>
@@ -171,8 +171,8 @@ Voici une sélection de mes projets en économétrie, data science, analyse spat
   </p>
 
   <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-    <a href="https://github.com/guergou-debug/Projets-Academiques-/tree/main/niger_jobs_scraper/README.md" style="background: #6F42C1; color: white; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">📥 Télécharger le rapport</a>
-    <a href="https://github.com/guergou-debug/Projets-Academiques-/tree/main/niger_jobs_scraper/Rapport%20Final/rapport_m_thodologique_et_analytique_march_de_l_emploi_formel_au_niger.pdf" target="_blank" style="background: #f4f0f8; color: #333; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">🐙 Voir le projet sur GitHub</a>
+    <a href="https://github.com/guergou-debug/Projets-Academiques-/blob/main/niger_jobs_scraper/Rapport%20Final/rapport_m_thodologique_et_analytique_march_de_l_emploi_formel_au_niger.pdf" style="background: #6F42C1; color: white; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">📥 Télécharger le rapport</a>
+    <a href="https://github.com/guergou-debug/Projets-Academiques-/tree/main/niger_jobs_scraper" target="_blank" style="background: #f4f0f8; color: #333; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">🐙 Voir le projet sur GitHub</a>
   </div>
 </div>
 
@@ -193,7 +193,7 @@ Voici une sélection de mes projets en économétrie, data science, analyse spat
   </p>
 
   <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-    <a href="https://github.com/guergou-debug/Projets-Academiques-/tree/main/enqueteur_niger_mining/README.md" style="background: #E74C3C; color: white; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">📥 Télécharger le rapport</a>
+    <a href="https://github.com/guergou-debug/Projets-Academiques-/blob/main/enqueteur_niger_mining/README.md" style="background: #E74C3C; color: white; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">📥 Télécharger le rapport</a>
     <a href="https://github.com/guergou-debug/Projets-Academiques-/tree/main/enqueteur_niger_mining" target="_blank" style="background: #fdf0f0; color: #333; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">🐙 Voir le projet sur GitHub</a>
   </div>
 </div>
@@ -237,8 +237,8 @@ Voici une sélection de mes projets en économétrie, data science, analyse spat
   </p>
 
   <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-    <a href="https://github.com/guergou-debug/Projets-Academiques-/tree/main/Cycle%20Economique%20Niger/rapport_cycle_niger.pdf" style="background: #B45309; color: white; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">📥 Télécharger le rapport</a>
-    <a href="https://github.com/guergou-debug/Projets-Academiques-/tree/main/Cycle%20Economique%20Niger" target="_blank" style="background: #fffbeb; color: #333; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">🐙 Voir le projet sur GitHub</a>
+    <a href="https://github.com/guergou-debug/Projets-Academiques-/blob/main/Cycle%20Nigerien/Rapport_Cycle_Eco_Niger.pdf" style="background: #B45309; color: white; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">📥 Télécharger le rapport</a>
+    <a href="https://github.com/guergou-debug/Projets-Academiques-/tree/main/Cycle%20Nigerien" target="_blank" style="background: #fffbeb; color: #333; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">🐙 Voir le projet sur GitHub</a>
   </div>
 </div>
 
@@ -259,7 +259,7 @@ Voici une sélection de mes projets en économétrie, data science, analyse spat
   </p>
 
   <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-    <a href="https://github.com/guergou-debug/Projets-Academiques-/tree/main/RBC%20France/rapport_rbc_france.pdf" style="background: #0E7490; color: white; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">📥 Télécharger le rapport</a>
+    <a href="https://github.com/guergou-debug/Projets-Academiques-/blob/main/RBC%20France/rapport_dsge_cycles_economiques_et_modele_rbc_pour_la_france.pdf" style="background: #0E7490; color: white; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">📥 Télécharger le rapport</a>
     <a href="https://github.com/guergou-debug/Projets-Academiques-/tree/main/RBC%20France" target="_blank" style="background: #ecfeff; color: #333; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">🐙 Voir le projet sur GitHub</a>
   </div>
 </div>
@@ -281,7 +281,7 @@ Voici une sélection de mes projets en économétrie, data science, analyse spat
   </p>
 
   <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-    <a href="https://github.com/guergou-debug/Projets-Academiques-/tree/main/Application%20de%20g%C3%A9neration%20automatis%C3%A9e%20de%20bulletins%20Scolaire" style="background: #28A745; color: white; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">📥 Télécharger le rapport</a>
+    <a href="https://github.com/guergou-debug/Projets-Academiques-/tree/main/Application%20de%20g%C3%A9neration%20automatis%C3%A9e%20de%20bulletins%20Scolaire" target="_blank" style="background: #28A745; color: white; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">📥 Voir le dossier du projet</a>
     <a href="https://github.com/guergou-debug/Projets-Academiques-/tree/main/Application%20de%20g%C3%A9neration%20automatis%C3%A9e%20de%20bulletins%20Scolaire" target="_blank" style="background: #f0faf4; color: #333; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">🐙 Voir le projet sur GitHub</a>
   </div>
 </div>
@@ -322,8 +322,8 @@ Voici une sélection de mes projets en économétrie, data science, analyse spat
   </p>
 
   <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-    <a href="LIEN_RAPPORT" style="background: #17A2B8; color: white; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">📥 Télécharger le rapport</a>
-    <a href="LIEN_GITHUB" target="_blank" style="background: #f0f8ff; color: #333; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">🐙 Voir le projet sur GitHub</a>
+    <a href="LIEN_RAPPORT_BLOB" style="background: #17A2B8; color: white; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">📥 Télécharger le rapport</a>
+    <a href="LIEN_GITHUB_TREE" target="_blank" style="background: #f0f8ff; color: #333; padding: 8px 20px; border-radius: 20px; text-decoration: none; display: inline-block; font-size: 0.9em;">🐙 Voir le projet sur GitHub</a>
   </div>
 </div>
 -->
